@@ -3,11 +3,11 @@
   "mode": "PAPER",
   "symbol": "QNT/USD",
   "strategy": "qnt-trend-v2",
-  "updated_at": "2026-12-15T11:15:31.044743+00:00",
+  "updated_at": "2026-12-15T11:30:30.914171+00:00",
   "started_at": "2026-11-06T01:01:15.145324+00:00",
-  "days_observed": 39.42657290994569,
-  "runs": 3776,
-  "coverage": 99.73586899101954,
+  "days_observed": 39.43698806536695,
+  "runs": 3777,
+  "coverage": 99.73593873778717,
   "recent_coverage": 100,
   "cash": 9961.978372342171,
   "equity": 9961.978372342171,
@@ -18,6 +18,50 @@
   "max_drawdown": 0.4340252673800338,
   "positions": [],
   "decisions": [
+    {
+      "slot": 1997038,
+      "at": "2026-12-15T11:30:30.914171+00:00",
+      "action": "HOLD",
+      "reason": "1h RSI 55.3; 1h volatility 1.08%; volume 1.24x prior 20 bars; DEX liquidity $966,144. Entry trend/RSI criteria not met. Liquidity and spread gates passed.",
+      "equity": 9961.978372342171,
+      "evidence": {
+        "price": 113.61,
+        "bid": 113.47,
+        "ask": 113.53,
+        "volume_24h": 19927.69288063,
+        "quote_fetched_at": 1797334224.9244945,
+        "source": "CCXT MCP / Kraken QNT/USD",
+        "liquidity_source": "DexPaprika MCP / Ethereum QNT pool TVL",
+        "indicators": {
+          "1h": {
+            "sma20": 113.078,
+            "sma50": 116.048,
+            "rsi": 55.26666666666665,
+            "volatility": 1.0794784375243112,
+            "volume_ratio": 1.2438749608229027,
+            "close": 113.58,
+            "candle_at": 1797328800.0
+          },
+          "4h": {
+            "sma20": 116.5675,
+            "sma50": 117.609,
+            "rsi": 23.44789356984481,
+            "volatility": 2.497863024066056,
+            "volume_ratio": 1.2148527169956667,
+            "close": 113.53,
+            "candle_at": 1797307200.0
+          }
+        },
+        "bearish": false,
+        "liquidity_updated_at": 1797333930.0,
+        "liquidity_usd": 966143.6532102269,
+        "volume_spike": false,
+        "eligible": true,
+        "bullish": false,
+        "reason": "1h RSI 55.3; 1h volatility 1.08%; volume 1.24x prior 20 bars; DEX liquidity $966,144. Entry trend/RSI criteria not met. Liquidity and spread gates passed.",
+        "strategy": "qnt-trend-v2"
+      }
+    },
     {
       "slot": 1997037,
       "at": "2026-12-15T11:15:31.044743+00:00",
@@ -1027,50 +1071,6 @@
         "eligible": true,
         "bullish": false,
         "reason": "1h RSI 50.8; 1h volatility 1.01%; volume 0.89x prior 20 bars; DEX liquidity $873,154. Entry trend/RSI criteria not met. Liquidity and spread gates passed.",
-        "strategy": "qnt-trend-v2"
-      }
-    },
-    {
-      "slot": 1997014,
-      "at": "2026-12-15T05:30:31.443635+00:00",
-      "action": "HOLD",
-      "reason": "1h RSI 50.8; 1h volatility 1.01%; volume 0.89x prior 20 bars; DEX liquidity $871,554. Entry trend/RSI criteria not met. Liquidity and spread gates passed.",
-      "equity": 9961.978372342171,
-      "evidence": {
-        "price": 114.68,
-        "bid": 114.64,
-        "ask": 114.7,
-        "volume_24h": 18651.34779267,
-        "quote_fetched_at": 1797312624.7191584,
-        "source": "CCXT MCP / Kraken QNT/USD",
-        "liquidity_source": "DexPaprika MCP / Ethereum QNT pool TVL",
-        "indicators": {
-          "1h": {
-            "sma20": 113.772,
-            "sma50": 116.756,
-            "rsi": 50.75445816186557,
-            "volatility": 1.0125960881911171,
-            "volume_ratio": 0.8947070033580067,
-            "close": 115.01,
-            "candle_at": 1797307200.0
-          },
-          "4h": {
-            "sma20": 116.603,
-            "sma50": 117.737,
-            "rsi": 17.513227513227534,
-            "volatility": 2.4976297601080644,
-            "volume_ratio": 1.3632334405415405,
-            "close": 112.61,
-            "candle_at": 1797292800.0
-          }
-        },
-        "bearish": false,
-        "liquidity_updated_at": 1797312570.0,
-        "liquidity_usd": 871554.0880200047,
-        "volume_spike": false,
-        "eligible": true,
-        "bullish": false,
-        "reason": "1h RSI 50.8; 1h volatility 1.01%; volume 0.89x prior 20 bars; DEX liquidity $871,554. Entry trend/RSI criteria not met. Liquidity and spread gates passed.",
         "strategy": "qnt-trend-v2"
       }
     }
