@@ -3,11 +3,11 @@
   "mode": "PAPER",
   "symbol": "QNT/USD",
   "strategy": "qnt-trend-v2",
-  "updated_at": "2026-12-16T07:00:30.071589+00:00",
+  "updated_at": "2026-12-16T07:15:30.759316+00:00",
   "started_at": "2026-11-06T01:01:15.145324+00:00",
-  "days_observed": 40.24947831325509,
-  "runs": 3855,
-  "coverage": 99.74126778783958,
+  "days_observed": 40.259902939724704,
+  "runs": 3856,
+  "coverage": 99.74133471288154,
   "recent_coverage": 100,
   "cash": 9961.978372342171,
   "equity": 9961.978372342171,
@@ -18,6 +18,50 @@
   "max_drawdown": 0.4340252673800338,
   "positions": [],
   "decisions": [
+    {
+      "slot": 1997117,
+      "at": "2026-12-16T07:15:30.759316+00:00",
+      "action": "HOLD",
+      "reason": "1h RSI 33.6; 1h volatility 0.71%; volume 0.20x prior 20 bars; DEX liquidity $913,446. Entry trend/RSI criteria not met. Liquidity and spread gates passed.",
+      "equity": 9961.978372342171,
+      "evidence": {
+        "price": 111.89,
+        "bid": 111.82,
+        "ask": 111.86,
+        "volume_24h": 11965.35234022,
+        "quote_fetched_at": 1797405324.7303278,
+        "source": "CCXT MCP / Kraken QNT/USD",
+        "liquidity_source": "DexPaprika MCP / Ethereum QNT pool TVL",
+        "indicators": {
+          "1h": {
+            "sma20": 114.445,
+            "sma50": 114.3066,
+            "rsi": 33.61921097770153,
+            "volatility": 0.7065938088318792,
+            "volume_ratio": 0.19907478696894054,
+            "close": 112.47,
+            "candle_at": 1797400800.0
+          },
+          "4h": {
+            "sma20": 116.27199999999999,
+            "sma50": 117.0924,
+            "rsi": 30.725462304409618,
+            "volatility": 1.2035702237866366,
+            "volume_ratio": 0.2114096014190324,
+            "close": 113.96,
+            "candle_at": 1797379200.0
+          }
+        },
+        "bearish": false,
+        "liquidity_updated_at": 1797405240.0,
+        "liquidity_usd": 913445.5698634958,
+        "volume_spike": false,
+        "eligible": true,
+        "bullish": false,
+        "reason": "1h RSI 33.6; 1h volatility 0.71%; volume 0.20x prior 20 bars; DEX liquidity $913,446. Entry trend/RSI criteria not met. Liquidity and spread gates passed.",
+        "strategy": "qnt-trend-v2"
+      }
+    },
     {
       "slot": 1997116,
       "at": "2026-12-16T07:00:30.071589+00:00",
@@ -1023,46 +1067,6 @@
         "eligible": true,
         "bullish": false,
         "reason": "1h RSI 50.7; 1h volatility 0.82%; volume 0.11x prior 20 bars; DEX liquidity $928,884. Entry trend/RSI criteria not met. Liquidity and spread gates passed.",
-        "strategy": "qnt-trend-v2"
-      }
-    },
-    {
-      "slot": 1997093,
-      "at": "2026-12-16T01:15:30.381375+00:00",
-      "action": "HOLD",
-      "reason": "Entry blocked: Stale DexPaprika liquidity; missing/invalid analysis or liquidity data.",
-      "equity": 9961.978372342171,
-      "evidence": {
-        "price": 113.46,
-        "bid": 113.51,
-        "ask": 113.58,
-        "volume_24h": 16759.66842974,
-        "quote_fetched_at": 1797383724.4723804,
-        "source": "CCXT MCP / Kraken QNT/USD",
-        "liquidity_source": "DexPaprika MCP / Ethereum QNT pool TVL",
-        "indicators": {
-          "1h": {
-            "sma20": 114.4315,
-            "sma50": 114.9422,
-            "rsi": 50.653266331658266,
-            "volatility": 0.8161498824864073,
-            "volume_ratio": 0.1120706812981583,
-            "close": 113.71,
-            "candle_at": 1797379200.0
-          },
-          "4h": {
-            "sma20": 116.8185,
-            "sma50": 117.149,
-            "rsi": 37.03943115707822,
-            "volatility": 2.5076506736932,
-            "volume_ratio": 0.3895774842624616,
-            "close": 113.76,
-            "candle_at": 1797364800.0
-          }
-        },
-        "bearish": true,
-        "eligible": false,
-        "reason": "Entry blocked: Stale DexPaprika liquidity; missing/invalid analysis or liquidity data.",
         "strategy": "qnt-trend-v2"
       }
     }
