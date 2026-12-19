@@ -3,19 +3,19 @@
   "mode": "PAPER",
   "symbol": "QNT/USD",
   "strategy": "qnt-trend-v2",
-  "updated_at": "2026-12-19T12:30:31.101777+00:00",
+  "updated_at": "2026-12-19T12:45:30.488678+00:00",
   "started_at": "2026-11-06T01:01:15.145324+00:00",
-  "days_observed": 43.47865690339495,
-  "runs": 4165,
-  "coverage": 99.76047904191617,
+  "days_observed": 43.48906647400724,
+  "runs": 4166,
+  "coverage": 99.76053639846744,
   "recent_coverage": 100,
   "cash": 9463.879453725063,
-  "equity": 9957.865804113573,
-  "pnl": -42.134195886426824,
+  "equity": 9956.898231077637,
+  "pnl": -43.10176892236268,
   "realized_pnl": -38.021627657828674,
   "win_rate": 0.0,
   "closed_trades": 2,
-  "max_drawdown": 0.47593461123064396,
+  "max_drawdown": 0.4847992399663492,
   "positions": [
     {
       "id": 1,
@@ -26,6 +26,46 @@
     }
   ],
   "decisions": [
+    {
+      "slot": 1997427,
+      "at": "2026-12-19T12:45:30.488678+00:00",
+      "action": "HOLD",
+      "reason": "Entry blocked: Stale DexPaprika liquidity; missing/invalid analysis or liquidity data. Existing QNT position retained; no pyramiding.",
+      "equity": 9956.898231077637,
+      "evidence": {
+        "price": 122.29,
+        "bid": 122.51,
+        "ask": 122.58,
+        "volume_24h": 11254.47746456,
+        "quote_fetched_at": 1797684324.3129025,
+        "source": "CCXT MCP / Kraken QNT/USD",
+        "liquidity_source": "DexPaprika MCP / Ethereum QNT pool TVL",
+        "indicators": {
+          "1h": {
+            "sma20": 122.6395,
+            "sma50": 119.2086,
+            "rsi": 55.39358600583088,
+            "volatility": 0.46059458746078197,
+            "volume_ratio": 1.3290586795052675,
+            "close": 123.35,
+            "candle_at": 1797678000.0
+          },
+          "4h": {
+            "sma20": 116.91799999999999,
+            "sma50": 116.255,
+            "rsi": 71.81174089068827,
+            "volatility": 1.7277765606566533,
+            "volume_ratio": 0.5683484979049572,
+            "close": 123.35,
+            "candle_at": 1797667200.0
+          }
+        },
+        "bearish": false,
+        "eligible": false,
+        "reason": "Entry blocked: Stale DexPaprika liquidity; missing/invalid analysis or liquidity data.",
+        "strategy": "qnt-trend-v2"
+      }
+    },
     {
       "slot": 1997426,
       "at": "2026-12-19T12:30:31.101777+00:00",
@@ -1027,46 +1067,6 @@
         "eligible": true,
         "bullish": false,
         "reason": "1h RSI 74.7; 1h volatility 0.69%; volume 0.21x prior 20 bars; DEX liquidity $967,122. Entry trend/RSI criteria not met. Liquidity and spread gates passed.",
-        "strategy": "qnt-trend-v2"
-      }
-    },
-    {
-      "slot": 1997403,
-      "at": "2026-12-19T06:45:30.597819+00:00",
-      "action": "HOLD",
-      "reason": "Entry blocked: Stale DexPaprika liquidity; missing/invalid analysis or liquidity data.",
-      "equity": 9961.978372342171,
-      "evidence": {
-        "price": 123.87,
-        "bid": 123.78,
-        "ask": 123.85,
-        "volume_24h": 10458.40361953,
-        "quote_fetched_at": 1797662724.1745248,
-        "source": "CCXT MCP / Kraken QNT/USD",
-        "liquidity_source": "DexPaprika MCP / Ethereum QNT pool TVL",
-        "indicators": {
-          "1h": {
-            "sma20": 120.9095,
-            "sma50": 118.2434,
-            "rsi": 79.8200514138818,
-            "volatility": 0.6840324103487769,
-            "volume_ratio": 0.47461287393555673,
-            "close": 124.08,
-            "candle_at": 1797656400.0
-          },
-          "4h": {
-            "sma20": 115.97749999999999,
-            "sma50": 115.8934,
-            "rsi": 78.20343461030383,
-            "volatility": 1.759775724031468,
-            "volume_ratio": 1.7045363263670328,
-            "close": 123.8,
-            "candle_at": 1797638400.0
-          }
-        },
-        "bearish": false,
-        "eligible": false,
-        "reason": "Entry blocked: Stale DexPaprika liquidity; missing/invalid analysis or liquidity data.",
         "strategy": "qnt-trend-v2"
       }
     }
